@@ -1,0 +1,9 @@
+* openweathermap
+
+Common Lisp client for the OpenWeatherMap API.
+
+|---------+------------------------------------------------------|
+| source  | git:https://github.com/DarrenN/openweathermap.git    |
+| commit  | 0000000                                              |
+| systems | openweathermap                                       |
+|---------+------------------------------------------------------|
